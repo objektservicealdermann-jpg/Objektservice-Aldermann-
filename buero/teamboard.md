@@ -39,3 +39,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-11-27 · Marketing-Chef: Woche = Bewertungen + Youtilly Düsseldorf/Köln. → Google-Helfer: Di-Beitrag zum Thema Baustellen-Endreinigung/Möbelmontage (keine Kundennamen, keine Adressen). → Video-Creator: Vorher/Nachher-Reel, sobald Inhaber Clip schickt. · offen
 - 2026-11-27 · Video-Creator: Foto-Reel „Montage“ (Sichtschutz vorher/nachher, Möbelaufbau, Schreinerarbeit) mit Logo-Schluss erstellt, wartet auf Freigabe. Lernpunkt: Texte müssen zum Foto passen (Sichtschutz-Foto nicht als Baureinigung ausgeben). · Freigabe offen
 - SEO-Check 28.11.2026: sauber
+- SEO-Check 29.11.2026: sauber
