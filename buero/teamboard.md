@@ -42,3 +42,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 29.11.2026: sauber
 - SEO-Check 30.11.2026: sauber
 - 2026-11-30 · SEO-Wochenbericht: Seiten-Checks 26.–30.11. sauber; Seite-2-Offensive nicht möglich (Search Console nicht verbunden, Inhaber gebeten); KI-Check: noch keine Antworten vom Inhaber. · offen
+- Youtilly-Scout 30.11.2026: keine neuen Ausschreibungen. Offen: Düsseldorf 5 Einzelobjekte + Köln C5110AA3 (Frist 04.12.) – wartet auf Entscheidung/Preis-OK des Inhabers.
