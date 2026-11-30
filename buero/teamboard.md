@@ -43,3 +43,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 30.11.2026: sauber
 - 2026-11-30 · SEO-Wochenbericht: Seiten-Checks 26.–30.11. sauber; Seite-2-Offensive nicht möglich (Search Console nicht verbunden, Inhaber gebeten); KI-Check: noch keine Antworten vom Inhaber. · offen
 - Youtilly-Scout 30.11.2026: keine neuen Ausschreibungen. Offen: Düsseldorf 5 Einzelobjekte + Köln C5110AA3 (Frist 04.12.) – wartet auf Entscheidung/Preis-OK des Inhabers.
+- 2026-11-30 · Marketing-Chef: Woche = Bewertung + 3 Nachfass-Anrufe Jülich + Besichtigung Düsseldorf. → Google-Helper: Di-Beitrag Winterdienst-Saisonstart (keine Preise, keine Kundennamen). → Social: Instagram-Freigabe (Beitrag Möbelaufbau, 2 Stories, Reel Montage) beim Inhaber offen. · offen
