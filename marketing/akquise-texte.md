@@ -37,6 +37,13 @@ Jülich, Kreis Düren, Aachen und Umgebung. 0176 23751407 (auch WhatsApp)
 Wer räumt bei Ihnen um 7 Uhr den Gehweg? Wir übernehmen Räumen und Streuen für Wohnhäuser, Läden, Praxen und Wohnanlagen – Sie zahlen nur, wenn wir wirklich im Einsatz waren. Kein Grundpreis, endet am 31. März von selbst.
 Jetzt Platz in der Tour sichern: 0176 23751407 (auch WhatsApp)
 
+**Neue Fassung Dezember (30.11.2026) – auch für Einfamilienhäuser:**
+**Titel:** Winterdienst Jülich – Gehweg räumen und streuen, auch für Einfamilienhäuser
+Sie sind morgens früh schon unterwegs, im Urlaub oder möchten bei Glätte nicht selbst raus? Wir räumen und streuen den Gehweg vor Ihrem Haus, bei Bedarf auch Zugang und Einfahrt. Für Einfamilienhäuser, Mehrfamilienhäuser, Läden und Praxen in Jülich und Umgebung.
+Abgerechnet wird nur, wenn wir wirklich im Einsatz waren. Schicken Sie uns kurz Ihre Adresse per WhatsApp, wir schauen uns den Gehweg an und melden uns mit einem Angebot.
+Objektservice Aldermann · 0176 23751407
+**Foto:** public/img/winterdienst-grafik.jpg (Grafik, kein Arbeitsfoto)
+
 ### 4. Zaun, Tor & Montage
 **Titel:** Zaunmontage & Reparaturen – Jägerzaun, Holzzaun, Stabgitter
 Alter Zaun schief oder morsch? Wir bauen ab, entsorgen und setzen den neuen Zaun mit Tor – sauber in Flucht und Höhe. Außerdem: Möbel- und Küchenmontage, klemmende Türen, kleine Reparaturen rund ums Haus. Gelernter Schreiner aus Jülich.
