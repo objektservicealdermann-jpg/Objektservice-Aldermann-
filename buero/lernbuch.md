@@ -48,3 +48,7 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - Der Inhaber konnte PDFs über normale Links in der Artifact-Seite NICHT öffnen. Lösung: PDF mit pdf.js direkt in der Seite anzeigen (disableFontFace:true, sonst Kästchen statt Text) + downloads-Capability. ZIP mit Ordnern für die Dateien-App als Alternative.
 - Mängellisten (26.11.2026): Einheiten immer als „Wohnung X“ bezeichnen (nicht „Nr. X“). Je Wohnung eine eigene Liste, Fotos nummeriert und den Punkten zugeordnet, Formulierung sachlich („Für die Ausbesserung ist das jeweilige Gewerk zuständig“).
 - 27.11.2026 Wochenpflege: Echte Einsätze (Neubau-Endreinigung, Möbelaufbau) direkt als neue Leistung auf die Website und in Social Media übernehmen – das zeigt, was wir wirklich machen.
+
+## 01.12.2026 – Google-Beitrag + Profilzahlen
+- Beitrag „Vorher/Nachher Balkon“ veröffentlicht (Foto balkon-nachher.jpg, Knopf Anrufen).
+- Profil letzte 7 Tage: 3× gesehen, 3 Website-Klicks, 0 Anrufe (Vorwoche: 12× gesehen, 2 Website-Klicks). Weniger Einblendungen, aber jeder, der das Profil gesehen hat, ist auch auf die Website. Erkenntnis: Das Profil wird ohne Bewertungen kaum ausgespielt – Bewertungen bleiben der wichtigste Hebel, Beiträge allein bringen wenig Reichweite.

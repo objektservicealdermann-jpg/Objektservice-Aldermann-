@@ -37,7 +37,7 @@ Ihr Team von Objektservice Aldermann
 ---
 
 ## 3 – Vorher/Nachher Balkon
-Status: offen
+Status: veröffentlicht am 01.12.2026
 Foto: balkon-nachher.jpg · Knopf: CALL
 
 Vorher, nachher: Bei diesem Balkon war der alte Sichtschutz aus Wellplatten verwittert und brüchig. Wir haben ihn abgebaut und durch neue, pflegeleichte Platten ersetzt, an einem Tag. Wenn bei Ihnen auch etwas in die Jahre gekommen ist, ob Sichtschutz, Zaun oder Tor, rufen Sie uns gern an. Die Besichtigung kostet nichts.
