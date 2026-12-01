@@ -45,3 +45,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - Youtilly-Scout 30.11.2026: keine neuen Ausschreibungen. Offen: Düsseldorf 5 Einzelobjekte + Köln C5110AA3 (Frist 04.12.) – wartet auf Entscheidung/Preis-OK des Inhabers.
 - 2026-11-30 · Marketing-Chef: Woche = Bewertung + 3 Nachfass-Anrufe Jülich + Besichtigung Düsseldorf. → Google-Helper: Di-Beitrag Winterdienst-Saisonstart (keine Preise, keine Kundennamen). → Social: Instagram-Freigabe (Beitrag Möbelaufbau, 2 Stories, Reel Montage) beim Inhaber offen. · offen
 - SEO-Check 01.12.2026: sauber
+- Youtilly-Scout 01.12.2026: neu MG Reichenberger Str. 3 (1 Objekt, Treppenhaus wöchentl. + Keller monatl. + Lampen/Fenster quartalsw., Frist 21.12., Start 01.01.2027, bis 31.12.2028) und MG Tonnendienst Eiben-/Espen-/Urftstraße (4 Objekte, nach Abfuhrplan, Frist 14.12., Start 01.01.2027). Lingen (Emsland) nicht passend. Wartet auf Inhaber (Interesse + Preis).
