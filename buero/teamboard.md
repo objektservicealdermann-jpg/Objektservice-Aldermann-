@@ -49,3 +49,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-01 · Google Ads erste Auswertung (23.–30.11.): 1.155 Einblendungen, 30 Klicks, 39,44 € (Ø 1,31 €/Klick), 0 erfasste Anrufe. Hausmeister 13 Klicks/18,28 €, Kleine Aufträge 13/16,12 €, Winterdienst 4/5,04 €. 33 ausschließende Keywords ergänzt (Hausverwaltungs-Namen, Sanitär/Heizung, OBI, Anleitungen, fremde Städte). Budget unverändert 5 €/Tag. Nächste Auswertung Mitte Dezember.
 - 2026-12-01 · Video-Creator: kein neues Video – Reel „Montage“ (27.11.) wartet noch auf Freigabe. Neues echtes Material: Vorher-Video Treppenhaus Neubau (Baustellenzustand). Inhaber um Nachher-Video nach der Endreinigung gebeten → dann Vorher/Nachher-Reel (ohne Hausnummern/Gesichter, kein Objektname). · offen
 - SEO-Check 02.12.2026: sauber
+- 2026-12-02 · Google Ads: Auswertung 23.11.–02.12. (44,94 €, 34 Klicks, 0 Anrufe). Auf Inhaber-OK Hausmeisterservice + Kleine Aufträge pausiert, nur Winterdienst aktiv.
