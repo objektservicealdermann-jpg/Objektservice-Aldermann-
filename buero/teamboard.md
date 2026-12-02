@@ -51,3 +51,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 02.12.2026: sauber
 - 2026-12-02 · Google Ads: Auswertung 23.11.–02.12. (44,94 €, 34 Klicks, 0 Anrufe). Auf Inhaber-OK Hausmeisterservice + Kleine Aufträge pausiert, nur Winterdienst aktiv.
 - Youtilly-Scout 02.12.2026: keine neuen Mails. Offen: Düsseldorf 5 Einzelobjekte + Köln (Frist Fr 04.12.), MG Tonnendienst (14.12.) + MG Reichenberger Str. (21.12.) – warten auf Entscheidung/Preise vom Inhaber.
+- 2026-12-02 · Marketing-Chef: Fokus Winterdienst Privathaushalte (Nachbarschaft neuer Kunden), Bewertung Besch, L95-Besichtigung Fr. → Google-Helfer: nächster Beitrag Winterdienst für Einfamilienhäuser (ohne Preise). · offen
