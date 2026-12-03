@@ -52,3 +52,5 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 ## 01.12.2026 – Google-Beitrag + Profilzahlen
 - Beitrag „Vorher/Nachher Balkon“ veröffentlicht (Foto balkon-nachher.jpg, Knopf Anrufen).
 - Profil letzte 7 Tage: 3× gesehen, 3 Website-Klicks, 0 Anrufe (Vorwoche: 12× gesehen, 2 Website-Klicks). Weniger Einblendungen, aber jeder, der das Profil gesehen hat, ist auch auf die Website. Erkenntnis: Das Profil wird ohne Bewertungen kaum ausgespielt – Bewertungen bleiben der wichtigste Hebel, Beiträge allein bringen wenig Reichweite.
+
+- 03.12.2026 (Postfach): Kommt ein unterschriebener Auftrag als Foto per Mail zurück, sofort an drei Stellen eintragen: Angebot im Rechnungsprogramm auf „angenommen“ (Foto als PDF ablegen), Kommandozentrale auf „beauftragt“, neues Objekt im Objektbuch. Danach den Inhaber fragen, wann die Pauschale abgerechnet wird.
