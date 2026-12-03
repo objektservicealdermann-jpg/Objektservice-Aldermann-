@@ -53,3 +53,5 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - Youtilly-Scout 02.12.2026: keine neuen Mails. Offen: Düsseldorf 5 Einzelobjekte + Köln (Frist Fr 04.12.), MG Tonnendienst (14.12.) + MG Reichenberger Str. (21.12.) – warten auf Entscheidung/Preise vom Inhaber.
 - 2026-12-02 · Marketing-Chef: Fokus Winterdienst Privathaushalte (Nachbarschaft neuer Kunden), Bewertung Besch, L95-Besichtigung Fr. → Google-Helfer: nächster Beitrag Winterdienst für Einfamilienhäuser (ohne Preise). · offen
 - SEO-Check 03.12.2026: sauber
+
+- 03.12.2026 Youtilly-Scout: keine neuen Youtilly-Mails. Offene LEG-Lose Köln/Düsseldorf (Frist 04.12.) hat der Inhaber heute zurückgestellt, er will sich erst genauer damit befassen. Noch offen: 2. Köln-Los bis 16.12., Mönchengladbach bis 14./21.12. Nicht ungefragt nachhaken.
