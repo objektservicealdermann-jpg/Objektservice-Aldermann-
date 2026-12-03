@@ -36,3 +36,6 @@
 
 ## Scout 30.11.2026
 - Keine neuen passenden Funde. Geprüft, nicht passend: Bevölkerungsschutzzentrum Kreis Düren (Planungsleistungen); Brücke AKK Mühlenteich Jülich (Bauleistung); Kleinanzeigen „Subunternehmer Gartenpflege/Treppenhaus“ Neuss (außerhalb Gebiet) und „Winterdienst Subunternehmer Düren“ (bereits bekannt).
+
+## Scout 03.12.2026
+- Keine neuen passenden Funde. Geprüft, nicht passend: Brücke AKK Mühlenteich Jülich (Bauleistung, bekannt); Stellenanzeigen Grünpflege/Gärtner (Landgemeinde Titz u. a., Festanstellung); „Hausmeister gesucht“ Kleinanzeigen Düren (Jobangebote, keine Dienstleister-Gesuche). Youtilly-Lose LEG Köln/Düsseldorf: vom Inhaber am 03.12. zurückgestellt.
