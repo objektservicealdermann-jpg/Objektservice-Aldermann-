@@ -58,5 +58,5 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - 04.12.2026 (Postfach): Einkäufe beim Großhandel kommen jetzt als PDF-Rechnung per Mail (Kundenkarte im Online-Konto hinterlegt). Diese Belege sofort mit Netto, USt und Zweck notieren und ablegen. Die USt darauf ist Vorsteuer und senkt die Umsatzsteuer-Zahllast.
 
 ## 04.12.2026 – Wochenpflege
-- Diese Woche kamen zwei Winterdienst-Anfragen von Privatleuten mit Einfamilienhaus, keine von Hausverwaltungen über die Website. Darum Saison-Band und Flyer auch auf Einfamilienhäuser ausgerichtet.
+- Die letzte Winterdienst-Anfrage über die Website kam von Privatleuten mit Einfamilienhaus, nicht von einer Hausverwaltung. Darum Saison-Band und Flyer auch auf Einfamilienhäuser ausgerichtet.
 - Instagram: Liegen noch Inhalte zur Freigabe beim Inhaber, keinen neuen Stapel dazulegen. Sonst stapeln sich Freigaben und es wird gar nichts gepostet.
