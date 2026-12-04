@@ -56,3 +56,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 
 - 03.12.2026 Youtilly-Scout: keine neuen Youtilly-Mails. Offene LEG-Lose Köln/Düsseldorf (Frist 04.12.) hat der Inhaber heute zurückgestellt, er will sich erst genauer damit befassen. Noch offen: 2. Köln-Los bis 16.12., Mönchengladbach bis 14./21.12. Nicht ungefragt nachhaken.
 - SEO-Check 04.12.2026: sauber
+- 04.12.2026 Youtilly-Scout: keine neuen Youtilly-Mails. Lose bleiben zurückgestellt (Inhaber 03.12.). Noch offen: 2. Köln-Los bis 16.12., Mönchengladbach bis 14./21.12.
