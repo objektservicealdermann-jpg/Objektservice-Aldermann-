@@ -59,3 +59,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 04.12.2026 Youtilly-Scout: keine neuen Youtilly-Mails. Lose bleiben zurückgestellt (Inhaber 03.12.). Noch offen: 2. Köln-Los bis 16.12., Mönchengladbach bis 14./21.12.
 - 2026-12-04 · Marketing-Chef: Fokus = Angebot L95 nach Besichtigung + Winterdienst-Flyer in der Nachbarschaft verteilen (Flyer fertig). → Google-Helfer: Di-Beitrag Winterdienst Einfamilienhäuser (weiterhin offen, ohne Preise). · offen
 - 2026-12-04 · Video-Creator: kein neues Video – keine neuen Aufnahmen vom Inhaber, Reel „Montage“ wartet weiter auf Freigabe (keinen zweiten Stapel anlegen). Nachher-Video Treppenhaus Neubau weiter offen. · offen
+- SEO-Check 05.12.2026: sauber
