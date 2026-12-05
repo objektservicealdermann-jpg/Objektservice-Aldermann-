@@ -60,3 +60,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-04 · Marketing-Chef: Fokus = Angebot L95 nach Besichtigung + Winterdienst-Flyer in der Nachbarschaft verteilen (Flyer fertig). → Google-Helfer: Di-Beitrag Winterdienst Einfamilienhäuser (weiterhin offen, ohne Preise). · offen
 - 2026-12-04 · Video-Creator: kein neues Video – keine neuen Aufnahmen vom Inhaber, Reel „Montage“ wartet weiter auf Freigabe (keinen zweiten Stapel anlegen). Nachher-Video Treppenhaus Neubau weiter offen. · offen
 - SEO-Check 05.12.2026: sauber
+- 05.12.2026 Youtilly-Scout: keine neuen Mails seit 04.12. Lose Köln Treppenhaus (Frist 16.12.), Neuss 18 Eingänge (29.12.), MG An den Hüren Tonnen (18.12.) mit Preisvorschlag beim Inhaber – wartet auf Freigabe.
