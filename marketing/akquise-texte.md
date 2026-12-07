@@ -100,6 +100,9 @@ Hallo zusammen, ich bin Jan-Luca, gelernter Schreiner aus Jülich, und habe mich
 Einfach kurz per WhatsApp ein Foto schicken, dann melde ich mich schnell: 0176 23751407
 Ich freue mich, wenn ihr mich weiterempfehlt!
 
+
+### Pflege-Verlauf
+- 07.12.2026: Anzeigen „Winterdienst“ und „Heckenschnitt & Gartenpflege“ laufen am 23.12. ab. Vorschlag: Winterdienst vor Ablauf kostenlos verlängern (nicht für 3,99 € hochschieben); Heckenschnitt-Anzeige jetzt durch Nr. 9 „Kleine Aufträge“ ersetzen (Foto: public/img Montage-/Reparaturbild), Nr. 7 „Laub“ ab Mitte Dezember löschen.
 ## Telefon-Leitfaden Nachfass-Anruf Hausverwaltungen
 1. „Guten Tag, Aldermann vom Objektservice Aldermann aus Jülich. Ich hatte Ihnen letzte Woche einen Brief geschickt – Hausmeister- und Gartenservice mit fester Monatspauschale. Sind Sie die richtige Ansprechperson dafür?“
 2. „Haben Sie aktuell Objekte, bei denen der Hausmeister oder die Gartenpflege nicht so läuft, wie Sie sich das wünschen – oder wo gerade jemand fehlt, z. B. beim Winterdienst?“
