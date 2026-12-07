@@ -3,3 +3,4 @@
 Format: Datum · Suchbegriff · Position vorher · Änderung
 
 - 30.11.2026: Noch keine Suchdaten – Search Console ist nicht mit Windsor verbunden. Inhaber um Verbindung gebeten. Keine Änderungen auf Verdacht.
+- 07.12.2026: Weiterhin keine Suchdaten – Search Console nicht mit Windsor verbunden. Inhaber erneut um Verbindung gebeten. Keine Änderungen auf Verdacht.
