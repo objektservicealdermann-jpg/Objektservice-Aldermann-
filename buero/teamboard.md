@@ -63,4 +63,5 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 06.12.2026: sauber
 - SEO-Check 07.12.2026: sauber
 - 2026-12-07 · SEO-Wochenbericht: Seiten-Checks 01.–07.12. sauber; Startseite Saison-Band Winterdienst angepasst (04.12.); Seite-2-Offensive weiter nicht möglich (Search Console nicht verbunden, erneut gebeten); KI-Check: noch keine Antworten. · offen
+- 2026-12-07 · Youtilly-Scout: keine neuen Mails/Lose; Entscheidung Inhaber zu Neuss/Köln/MG offen (Fristen 16./18./29.12.). · offen
 - 05.12.2026 Youtilly-Scout: keine neuen Mails seit 04.12. Lose Köln Treppenhaus (Frist 16.12.), Neuss 18 Eingänge (29.12.), MG An den Hüren Tonnen (18.12.) mit Preisvorschlag beim Inhaber – wartet auf Freigabe.
