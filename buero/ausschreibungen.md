@@ -39,3 +39,6 @@
 
 ## Scout 03.12.2026
 - Keine neuen passenden Funde. Geprüft, nicht passend: Brücke AKK Mühlenteich Jülich (Bauleistung, bekannt); Stellenanzeigen Grünpflege/Gärtner (Landgemeinde Titz u. a., Festanstellung); „Hausmeister gesucht“ Kleinanzeigen Düren (Jobangebote, keine Dienstleister-Gesuche). Youtilly-Lose LEG Köln/Düsseldorf: vom Inhaber am 03.12. zurückgestellt.
+
+## Scout 07.12.2026
+- Keine neuen passenden Funde. Geprüft, nicht passend: Autobahn GmbH Vergabeplattform (Bau/Planung), Splittfegearbeiten/Straßenreinigung Kreisstraßenmeistereien (Großgerät, Ort unklar), Gebäudereinigungs-Sammelportale (Innenreinigung). Gesuche-Suche (Kleinanzeigen) technisch nicht durchgelaufen, nächster Lauf.
