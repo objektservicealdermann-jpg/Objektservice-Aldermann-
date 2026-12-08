@@ -60,3 +60,4 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 ## 04.12.2026 – Wochenpflege
 - Die letzte Winterdienst-Anfrage über die Website kam von Privatleuten mit Einfamilienhaus, nicht von einer Hausverwaltung. Darum Saison-Band und Flyer auch auf Einfamilienhäuser ausgerichtet.
 - Instagram: Liegen noch Inhalte zur Freigabe beim Inhaber, keinen neuen Stapel dazulegen. Sonst stapeln sich Freigaben und es wird gar nichts gepostet.
+- 08.12.2026 Postfach: Hausverwaltungen schicken neue Termine (z. B. TÜV/Aufzug) oft als Antwort in einem alten Thread mit altem Betreff. Antworten immer ganz lesen, Termin sofort in den Wochenplan.
