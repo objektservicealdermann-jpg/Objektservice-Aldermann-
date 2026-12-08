@@ -48,7 +48,7 @@ Ihr Team von Objektservice Aldermann
 ---
 
 ## 4 – Hausmeisterservice für Hausverwaltungen
-Status: offen
+Status: veröffentlicht am 08.12.2026
 Foto: muelltonnenbox-montage.jpg · Knopf: LEARN_MORE → https://www.objektservicealdermann.com/leistungen/hausmeisterservice/
 
 Was sich Hausverwaltungen von einem Hausmeisterservice am meisten wünschen? Dass er einfach zuverlässig da ist. Genau so arbeiten wir: Wir machen regelmäßige Kontrollgänge, kümmern uns um Mülltonnen, Außenanlagen und Winterdienst und erledigen kleine Reparaturen direkt vor Ort, statt sie nur zu melden. Alles zu einer festen Monatspauschale. Wir betreuen Objekte in Jülich, Düren, Aachen, Köln, Düsseldorf und Umgebung.
