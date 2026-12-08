@@ -68,3 +68,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 05.12.2026 Youtilly-Scout: keine neuen Mails seit 04.12. Lose Köln Treppenhaus (Frist 16.12.), Neuss 18 Eingänge (29.12.), MG An den Hüren Tonnen (18.12.) mit Preisvorschlag beim Inhaber – wartet auf Freigabe.
 - SEO-Check 08.12.2026: sauber
 - 08.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen 2. Köln-Los 16.12., MG 14./18./21.12., Neuss 29.12.
+- 2026-12-08 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe. Neue Fotos heute (Bad Elsdorf, Wohnung Hansemannstr.) sind private Wohnungen mit persönlichen Sachen → nicht für Social Media. Nachher-Video Treppenhaus Neubau weiter offen. · offen
