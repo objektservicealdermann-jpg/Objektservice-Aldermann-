@@ -67,3 +67,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-07 · Marketing-Chef: Fokus Nachfass-Anrufe HV (Inhaber), Kleinanzeigen-Helfer: Winterdienst/Hecke-Anzeigen am 14.12. erneuern (Ablauf 23.12.), Hecke-Anzeige ggf. durch Kombi „Kleine Aufträge“ ersetzen. · offen
 - 05.12.2026 Youtilly-Scout: keine neuen Mails seit 04.12. Lose Köln Treppenhaus (Frist 16.12.), Neuss 18 Eingänge (29.12.), MG An den Hüren Tonnen (18.12.) mit Preisvorschlag beim Inhaber – wartet auf Freigabe.
 - SEO-Check 08.12.2026: sauber
+- 08.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen 2. Köln-Los 16.12., MG 14./18./21.12., Neuss 29.12.
