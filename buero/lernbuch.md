@@ -61,3 +61,7 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - Die letzte Winterdienst-Anfrage über die Website kam von Privatleuten mit Einfamilienhaus, nicht von einer Hausverwaltung. Darum Saison-Band und Flyer auch auf Einfamilienhäuser ausgerichtet.
 - Instagram: Liegen noch Inhalte zur Freigabe beim Inhaber, keinen neuen Stapel dazulegen. Sonst stapeln sich Freigaben und es wird gar nichts gepostet.
 - 08.12.2026 Postfach: Hausverwaltungen schicken neue Termine (z. B. TÜV/Aufzug) oft als Antwort in einem alten Thread mit altem Betreff. Antworten immer ganz lesen, Termin sofort in den Wochenplan.
+
+## 08.12.2026 – Google-Beitrag + Profilzahlen
+- Beitrag 4 (Hausmeisterservice für Hausverwaltungen) veröffentlicht.
+- Profil letzte 7 Tage: 19× gesehen, 2 Website-Klicks, 0 Anrufe (Vorwoche: 3× gesehen, 3 Klicks). Einblendungen wieder höher, vor allem in Maps. Erkenntnis: Reichweite schwankt stark von Woche zu Woche; ohne Bewertungen bleibt sie klein. Bewertungen weiter der wichtigste Hebel.
