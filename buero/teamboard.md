@@ -69,3 +69,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 08.12.2026: sauber
 - 08.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen 2. Köln-Los 16.12., MG 14./18./21.12., Neuss 29.12.
 - 2026-12-08 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe. Neue Fotos heute (Bad Elsdorf, Wohnung Hansemannstr.) sind private Wohnungen mit persönlichen Sachen → nicht für Social Media. Nachher-Video Treppenhaus Neubau weiter offen. · offen
+- SEO-Check 09.12.2026: sauber
