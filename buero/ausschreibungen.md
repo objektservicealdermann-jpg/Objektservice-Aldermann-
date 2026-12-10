@@ -42,3 +42,6 @@
 
 ## Scout 07.12.2026
 - Keine neuen passenden Funde. Geprüft, nicht passend: Autobahn GmbH Vergabeplattform (Bau/Planung), Splittfegearbeiten/Straßenreinigung Kreisstraßenmeistereien (Großgerät, Ort unklar), Gebäudereinigungs-Sammelportale (Innenreinigung). Gesuche-Suche (Kleinanzeigen) technisch nicht durchgelaufen, nächster Lauf.
+
+## Scout 10.12.2026
+- Keine neuen passenden Funde. Geprüft, nicht passend: Stadt Jülich Reinigungsdienste (TED 2026, reine Innenreinigung); BLB NRW Gebäudetechnik Aachen/Düren/Heinsberg (Technik, zu groß); Stellenanzeigen Hausmeister (DIS Düren = FM-Firma, Caritas Düren-Jülich Pflegezentren, Festanstellung). Keine Gesuche von Privatleuten/WEGs gefunden.
