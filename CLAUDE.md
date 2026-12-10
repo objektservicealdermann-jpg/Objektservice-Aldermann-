@@ -57,6 +57,7 @@ Claude ist dauerhaft für Website, Google-Profil und Social Media zuständig: al
 
 ## Schreibstil für Social Media & Google-Beiträge (Wunsch des Inhabers)
 - **Gilt für ALLE Helfer/Agenten und alle Texte, die Menschen lesen** (Instagram, Google, LinkedIn, Kleinanzeigen, Website, E-Mails, Briefe, Angebotsanschreiben): vorher den Skill `natuerlich-schreiben` anwenden (`.claude/skills/natuerlich-schreiben/`, Muster-Liste in `references/ki-muster.md`). Texte sollen menschlich klingen, nicht nach KI – z. B. keine langen Gedankenstriche, kein „nicht nur … sondern auch“, keine Dreierreihen, keine KI-Floskeln (Inhaber 25.11.2026).
+- E-Mails/Nachrichten an Kunden NICHT mit „Vielen Dank für Ihre Nachricht/Rückmeldung“ anfangen – klingt nach KI. Direkt und locker einsteigen („Super, dann machen wir … fest“, „Klar, das machen wir gern“) (Inhaber 10.12.2026).
 - Persönlich und natürlich, in der Wir-Form („wir“ = Objektservice Aldermann) – nicht nach Werbeagentur oder KI klingen.
 - Keine Emoji-Aufzählungen, höchstens mal ein einzelnes Emoji. Keine Floskeln.
 - Kunden siezen („Sie“). Unterschrift immer: „Ihr Team von Objektservice Aldermann“ + 0176 23751407. Nie den Namen des Inhabers als Unterschrift.
