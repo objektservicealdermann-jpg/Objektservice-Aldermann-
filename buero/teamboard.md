@@ -77,3 +77,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 10.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14./18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
 - 11.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14./18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
 - 2026-12-11 · Marketing-Chef: Inhaber ausgelastet → 1 Handgriff: Bewertungsbitte nach Spiegel-Termin (Stammkundin). Fokus: Pauschale Neubau Düsseldorf abschließen. Kleinanzeigen-Helfer 14.12. erneuern bleibt. · offen
+- 2026-12-11 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe; neue Aufnahmen (Kellertür, Mängelfotos Neubau) sind Arbeits-Dokumentation, nicht für Social Media. · offen
