@@ -65,3 +65,9 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 ## 08.12.2026 – Google-Beitrag + Profilzahlen
 - Beitrag 4 (Hausmeisterservice für Hausverwaltungen) veröffentlicht.
 - Profil letzte 7 Tage: 19× gesehen, 2 Website-Klicks, 0 Anrufe (Vorwoche: 3× gesehen, 3 Klicks). Einblendungen wieder höher, vor allem in Maps. Erkenntnis: Reichweite schwankt stark von Woche zu Woche; ohne Bewertungen bleibt sie klein. Bewertungen weiter der wichtigste Hebel.
+
+## 11.12.2026 – Wochenpflege
+- Website: alle Seiten erreichbar, Saison-Band Winterdienst passt. Keine Änderung nötig.
+- Instagram: kein neuer Stapel, weil das Reel „Montage“ noch auf Freigabe wartet (Regel vom 04.12.).
+- Kunden-Mails: Inhaber findet „Vielen Dank für Ihre Nachricht“ als Einstieg zu KI-typisch, will es aber trotzdem höflich. Also direkt zur Sache, freundlich, ohne Floskel und ohne zu locker zu werden („gern helfen wir Ihnen wieder …“).
+- Google-Profil 7 Tage: 13× gesehen, 0 Klicks, 0 Anrufe. Die Reichweite schwankt weiter stark. Feste Monatspauschalen (z. B. Neubau Düsseldorf) bringen gerade viel mehr als Online-Werbung.
