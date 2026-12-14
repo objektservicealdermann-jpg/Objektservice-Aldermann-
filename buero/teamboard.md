@@ -84,3 +84,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-11 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe; neue Aufnahmen (Kellertür, Mängelfotos Neubau) sind Arbeits-Dokumentation, nicht für Social Media. · offen
 - 2026-12-14 · SEO-Wochenbericht: Seiten-Checks 08.–14.12. sauber; Seite-2-Offensive weiter nicht möglich (Search Console nicht verbunden, 3. Bitte; Windsor-Test endet ~16.12.); KI-Check: noch keine Antworten. · offen
 - 14.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14.(heute)/18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
+- 2026-12-14 · Marketing-Chef: GBP 7 Tage 24/0/0; Anrufliste leer; Kundenfrage Termin 05.01. an Inhaber; keine neuen Aufgaben für Helfer. · offen
