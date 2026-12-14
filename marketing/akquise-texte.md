@@ -101,8 +101,22 @@ Einfach kurz per WhatsApp ein Foto schicken, dann melde ich mich schnell: 0176 2
 Ich freue mich, wenn ihr mich weiterempfehlt!
 
 
+**Winter-Fassung ohne Laub (14.12.2026):**
+**Titel:** Handwerker Jülich: Möbelmontage, Reparaturen, Entrümpelung
+Kleine Aufträge erledigen wir schnell und sauber. Jan-Luca Aldermann ist gelernter Schreiner aus Jülich.
+- Möbel- und Küchenmontage (Schränke, Betten, Regale, Küchen)
+- Kleinreparaturen: Türen einstellen, Schranktüren, Leisten, Griffe
+- Spiegel, Lampen, Gardinenstangen und Jalousien anbringen oder abhängen
+- Entrümpelung von Keller, Dachboden oder Büro mit Abtransport
+Mehrere Kleinigkeiten gern in einem Termin. Wir sind in Jülich, im Kreis Düren, in Aachen und Heinsberg unterwegs.
+Schicken Sie einfach ein Foto per WhatsApp, wir melden uns schnell.
+Objektservice Aldermann · 0176 23751407
+**Fotos:** public/img/moebel-reparatur.jpg (Titelbild), public/img/innenausbau-tuerrahmen.jpg, public/social/post-entruempelung-vorher-nachher.jpg
+
+
 ### Pflege-Verlauf
 - 07.12.2026: Anzeigen „Winterdienst“ und „Heckenschnitt & Gartenpflege“ laufen am 23.12. ab. Vorschlag: Winterdienst vor Ablauf kostenlos verlängern (nicht für 3,99 € hochschieben); Heckenschnitt-Anzeige jetzt durch Nr. 9 „Kleine Aufträge“ ersetzen (Foto: public/img Montage-/Reparaturbild), Nr. 7 „Laub“ ab Mitte Dezember löschen.
+- 14.12.2026: Winterdienst-Anzeige vor Ablauf 23.12. kostenlos verlängern; Heckenschnitt-Anzeige durch Kombi „Kleine Aufträge“ (Winter-Fassung ohne Laub, 14.12.) ersetzen; Laub-Anzeige Nr. 7 löschen (Saison vorbei).
 
 ## Telefon-Leitfaden Nachfass-Anruf Hausverwaltungen
 1. „Guten Tag, Aldermann vom Objektservice Aldermann aus Jülich. Ich hatte Ihnen letzte Woche einen Brief geschickt – Hausmeister- und Gartenservice mit fester Monatspauschale. Sind Sie die richtige Ansprechperson dafür?“
