@@ -72,3 +72,5 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - Kunden-Mails: Inhaber findet „Vielen Dank für Ihre Nachricht“ als Einstieg zu KI-typisch, will es aber trotzdem höflich. Also direkt zur Sache, freundlich, ohne Floskel und ohne zu locker zu werden („gern helfen wir Ihnen wieder …“).
 - Google-Profil 7 Tage: 13× gesehen, 0 Klicks, 0 Anrufe. Die Reichweite schwankt weiter stark. Feste Monatspauschalen (z. B. Neubau Düsseldorf) bringen gerade viel mehr als Online-Werbung.
 - 13.12.2026: Instagram-Beitrag „Wir suchen Verstärkung in Düsseldorf“ gepostet (Inhaber-OK). Bild öffentlich machen: nach public/img/social/ legen, auf main pushen, warten bis live, dann Windsor create_image_post mit der Website-URL (Windsor-Upload-Host ist im Netzwerk gesperrt). Inhaber wollte: Skyline als Hintergrund, Logo groß vorne, keine Aufgabenliste, Bewerbung per E-Mail.
+
+- 14.12.2026: Fehler: „kannst du Bescheid sagen“ als Sende-Freigabe verstanden und eine Kundenmail direkt geschickt. Inhaber: immer nur Entwürfe. Regel in CLAUDE.md verschärft.
