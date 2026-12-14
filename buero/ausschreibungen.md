@@ -45,3 +45,6 @@
 
 ## Scout 10.12.2026
 - Keine neuen passenden Funde. Geprüft, nicht passend: Stadt Jülich Reinigungsdienste (TED 2026, reine Innenreinigung); BLB NRW Gebäudetechnik Aachen/Düren/Heinsberg (Technik, zu groß); Stellenanzeigen Hausmeister (DIS Düren = FM-Firma, Caritas Düren-Jülich Pflegezentren, Festanstellung). Keine Gesuche von Privatleuten/WEGs gefunden.
+
+## Scout 14.12.2026
+- Keine neuen passenden Funde. Geprüft (TED 09.–14.12., Grünpflege/Winterdienst/Hausmeister), nicht passend: Flughafen Düsseldorf „RV Grünlandbewirtschaftung Landseite“ (Großflächen, Teilnahmefrist 18.01.2027); BImA Bonn „Grauflächenreinigung und Winterdienst“ (außerhalb Gebiet, EU-weit); sonst nur Aufträge außerhalb NRW. Gesuche (Kleinanzeigen/Indeed): nur Stellenangebote, keine Aufträge.
