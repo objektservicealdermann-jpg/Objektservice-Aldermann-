@@ -74,3 +74,4 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - 13.12.2026: Instagram-Beitrag „Wir suchen Verstärkung in Düsseldorf“ gepostet (Inhaber-OK). Bild öffentlich machen: nach public/img/social/ legen, auf main pushen, warten bis live, dann Windsor create_image_post mit der Website-URL (Windsor-Upload-Host ist im Netzwerk gesperrt). Inhaber wollte: Skyline als Hintergrund, Logo groß vorne, keine Aufgabenliste, Bewerbung per E-Mail.
 
 - 14.12.2026: Fehler: „kannst du Bescheid sagen“ als Sende-Freigabe verstanden und eine Kundenmail direkt geschickt. Inhaber: immer nur Entwürfe. Regel in CLAUDE.md verschärft.
+- 15.12.2026: Lieferanten stellen auf E-Rechnung um und verlangen per Mail die Stammdaten mit Frist (sonst Kundenkonto gesperrt). Solche Mails mit Link nie blind anklicken lassen: dem Inhaber raten, sich über die offizielle Seite oder per Anruf beim Händler zu melden.
