@@ -55,3 +55,47 @@ Was sich Hausverwaltungen von einem Hausmeisterservice am meisten wünschen? Das
 
 Ihr Team von Objektservice Aldermann
 0176 23751407
+
+---
+
+## 5 – Feiertage: Abfuhrtermine verschieben sich
+Status: Entwurf – Freigabe nötig (geplant 22.12.2026)
+Foto: muelltonnenbox-montage.jpg · Knopf: CALL
+
+Über Weihnachten und Neujahr verschieben sich fast überall die Abfuhrtermine, oft um einen oder zwei Tage. Wer da nicht aufpasst, hat die Tonnen am falschen Tag draußen stehen oder bleibt auf vollen Tonnen sitzen. Bei den Objekten, die wir betreuen, haben wir die Feiertagstermine schon eingeplant und stellen die Tonnen rechtzeitig raus und wieder rein. Wenn Sie so etwas auch für Ihr Haus suchen, rufen Sie uns gern an.
+
+Ihr Team von Objektservice Aldermann
+0176 23751407
+
+---
+
+## 6 – Neue Möbel nach Weihnachten
+Status: Entwurf – Freigabe nötig (geplant 29.12.2026)
+Foto: moebel-reparatur.jpg · Knopf: LEARN_MORE → https://www.objektservicealdermann.com/leistungen/reparatur-montage/
+
+Der neue Schrank steht noch im Karton im Flur? Dann kommen wir gern vorbei und bauen ihn auf. Bei uns arbeitet ein gelernter Schreiner, deshalb steht am Ende alles gerade, die Türen schließen sauber und auf Wunsch wird der Schrank auch an der Wand gesichert. Schicken Sie uns einfach ein Foto oder den Link zum Möbelstück per WhatsApp, dann sagen wir Ihnen schnell, wann wir Zeit haben.
+
+Ihr Team von Objektservice Aldermann
+0176 23751407
+
+---
+
+## 7 – Glätte im Januar
+Status: Entwurf – Freigabe nötig (geplant 05.01.2027)
+Foto: winterdienst-grafik.jpg · Knopf: LEARN_MORE → https://www.objektservicealdermann.com/leistungen/winterdienst/
+
+Im Januar wird es auf Gehwegen oft am glattesten, gerade morgens nach einer klaren Nacht. Für geräumte und gestreute Wege vor dem Haus sind Eigentümer und Vermieter verantwortlich, und das auch dann, wenn sie selbst gerade nicht vor Ort sind. Wir übernehmen den Winterdienst für Wohnhäuser und Gewerbe in Jülich und Umgebung. Auch mitten im Winter können Sie noch einsteigen, rufen Sie uns einfach an.
+
+Ihr Team von Objektservice Aldermann
+0176 23751407
+
+---
+
+## 8 – Wohnung frei? Wir machen sie fertig
+Status: Entwurf – Freigabe nötig (geplant 12.01.2027)
+Foto: innenausbau-tuerrahmen.jpg · Knopf: CALL
+
+Wenn eine Wohnung zwischen zwei Mietern leer steht, bleibt oft wenig Zeit. Wir kümmern uns darum, dass sie schnell wieder bezugsfertig ist: Wir reinigen gründlich, bauen Küchen oder Möbel auf und erledigen Kleinigkeiten wie klemmende Türen, lose Griffe oder fehlende Leisten gleich mit. Für Vermieter und Hausverwaltungen heißt das ein Ansprechpartner statt mehrerer Handwerker. Rufen Sie uns an, wir schauen uns die Wohnung gern an.
+
+Ihr Team von Objektservice Aldermann
+0176 23751407
