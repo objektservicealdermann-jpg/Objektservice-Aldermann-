@@ -48,3 +48,7 @@
 
 ## Scout 14.12.2026
 - Keine neuen passenden Funde. Geprüft (TED 09.–14.12., Grünpflege/Winterdienst/Hausmeister), nicht passend: Flughafen Düsseldorf „RV Grünlandbewirtschaftung Landseite“ (Großflächen, Teilnahmefrist 18.01.2027); BImA Bonn „Grauflächenreinigung und Winterdienst“ (außerhalb Gebiet, EU-weit); sonst nur Aufträge außerhalb NRW. Gesuche (Kleinanzeigen/Indeed): nur Stellenangebote, keine Aufträge.
+
+## Scout 17.12.2026
+- **NEU, passend: Grünflächenpflege 2027 im Stadtgebiet Geilenkirchen** (Stadt Geilenkirchen, Kreis Heinsberg). Offenes Verfahren, 7 Lose, erstmals nach Ortsteilen aufgeteilt: Kitas/Schulen/Gelobad; Regenrückhaltebecken; Bauchem; Stadtzentrum; Grotenrath/Teveren u. a.; Hünshoven/Immendorf/Apweiler/Waurichen; Rischden/Tripsrath u. a. Rasen- und Beetpflege für 2027. **Angebotsfrist 15.01.2027.** Unterlagen: https://www.vergaben-wirtschaftsregion-aachen.de/VMPSatellite/notice/CXS0YR1DY4L1XKMT (TED 874516-2026). Warum passend: kleine Ortsteil-Lose, ca. 30 Min. von Jülich, Rasen/Beete = unsere Leistung, größere Lose mit GaLaBau-Partner. Vor Abgabe: Unterlagen laden (Flächen m², Häufigkeit, Eignungsnachweise), Preise nur mit Inhaber.
+- Geprüft, nicht passend: DWD Wetterwarten (bundesweit, Spezialtechnik), Stadt Eschweiler Nutzfahrzeug (Lieferung), sonst außerhalb NRW.
