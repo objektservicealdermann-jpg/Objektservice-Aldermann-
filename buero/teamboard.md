@@ -80,6 +80,7 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - SEO-Check 15.12.2026: sauber
 - SEO-Check 16.12.2026: sauber
 - SEO-Check 17.12.2026: sauber (11 Seiten, keine Fehler).
+- SEO-Check 18.12.2026: sauber (11 Seiten, keine Fehler).
 - 10.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14./18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
 - 11.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14./18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
 - 12.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 14./18./21.12., 2. Köln-Los 16.12., Neuss 29.12.
