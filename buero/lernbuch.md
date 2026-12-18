@@ -75,3 +75,5 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 
 - 14.12.2026: Fehler: „kannst du Bescheid sagen“ als Sende-Freigabe verstanden und eine Kundenmail direkt geschickt. Inhaber: immer nur Entwürfe. Regel in CLAUDE.md verschärft.
 - 15.12.2026: Lieferanten stellen auf E-Rechnung um und verlangen per Mail die Stammdaten mit Frist (sonst Kundenkonto gesperrt). Solche Mails mit Link nie blind anklicken lassen: dem Inhaber raten, sich über die offizielle Seite oder per Anruf beim Händler zu melden.
+
+- 18.12.2026 (Wochenpflege): Website alle 9 Seiten 200, Saison-Band Winter passt. Fotos aus dem Hotel nicht für Social Media nehmen (wirkt wie Bestandskunden-Referenz) – lieber neutrale Außen-/Montagefotos. Grafiken mit eigenem Text (winterdienst-grafik.jpg) eignen sich nicht als Hintergrund für Text-Overlay. Windsor-Gratistarif (1 Konto) blockiert GBP-Zahlen und ggf. Instagram-Posting – Entscheidung des Inhabers abwarten.
