@@ -1,0 +1,1171 @@
+[
+{
+"datum": "2027-01-05",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-01-06",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-07",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-11",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-01-12",
+"rein": "Papier",
+"raus": null,
+"text": "Papier rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-13",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-01-14",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-19",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-01-20",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-21",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-01-27",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-01-28",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-02",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-02-03",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-04",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-08",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-02-09",
+"rein": "Papier",
+"raus": null,
+"text": "Papier rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-11",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-02-12",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-16",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-02-17",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-18",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-02-24",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-02-25",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-02",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-03",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-04",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-08",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-09",
+"rein": "Papier",
+"raus": null,
+"text": "Papier rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-10",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-11",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-16",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-17",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-18",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-23",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-24",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-03-30",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-03-31",
+"rein": "Bio",
+"raus": null,
+"text": "Bio rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-01",
+"rein": null,
+"raus": "Gelb",
+"text": "Gelb raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-04-02",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-05",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-04-06",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-07",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-08",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-13",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-04-14",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-15",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-20",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-04-21",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-22",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-27",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-04-28",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-04-29",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-03",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-04",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-05",
+"rein": "Bio",
+"raus": null,
+"text": "Bio rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-06",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-07",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-11",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-12",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-13",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-19",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-20",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-21",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-25",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-26",
+"rein": "Bio",
+"raus": null,
+"text": "Bio rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-27",
+"rein": null,
+"raus": "Gelb",
+"text": "Gelb raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-05-28",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-05-31",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-06-01",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-02",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-03",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-08",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-06-09",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-10",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-15",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-06-16",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-17",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-22",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-06-23",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-24",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-28",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-06-29",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-06-30",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-01",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-06",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-07-07",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-08",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-13",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-07-14",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-15",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-20",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-07-21",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-22",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-26",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-07-27",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-28",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-07-29",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-03",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-08-04",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-05",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-10",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-08-11",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-12",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-17",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-08-18",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-19",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-23",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-08-24",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-25",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-26",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-08-31",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-09-01",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-02",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-07",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-09-08",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-09",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-14",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-09-15",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-16",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-20",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-09-21",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-22",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-23",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-28",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-09-29",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-09-30",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-05",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-10-06",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-07",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-12",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-10-13",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-14",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-18",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-10-19",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-20",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-21",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-26",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-10-27",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-10-28",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-03",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-11-04",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-05",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-09",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-11-10",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-11",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-15",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-11-16",
+"rein": "Papier",
+"raus": "Bio",
+"text": "Papier rein · Bio raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-17",
+"rein": "Bio",
+"raus": "Restmüll",
+"text": "Bio rein · Restmüll raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-18",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-23",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-11-24",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-11-25",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-01",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-02",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-07",
+"rein": null,
+"raus": "Bio + Grün",
+"text": "Bio + Grün raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-08",
+"rein": "Bio + Grün",
+"raus": "Gelb",
+"text": "Bio + Grün rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-09",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-13",
+"rein": null,
+"raus": "Papier",
+"text": "Papier raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-14",
+"rein": "Papier",
+"raus": null,
+"text": "Papier rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-15",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-16",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-21",
+"rein": null,
+"raus": "Bio",
+"text": "Bio raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-22",
+"rein": "Bio",
+"raus": "Gelb",
+"text": "Bio rein · Gelb raus",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-23",
+"rein": "Gelb",
+"raus": null,
+"text": "Gelb rein",
+"zeit": "mittags"
+},
+{
+"datum": "2027-12-28",
+"rein": null,
+"raus": "Restmüll",
+"text": "Restmüll raus",
+"zeit": "abends"
+},
+{
+"datum": "2027-12-29",
+"rein": "Restmüll",
+"raus": null,
+"text": "Restmüll rein",
+"zeit": "mittags"
+}
+]
