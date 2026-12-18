@@ -91,6 +91,7 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 15.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen 2. Köln-Los 16.12., MG 18./21.12., Neuss 29.12.
 - 16.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen 2. Köln-Los 16.12. (heute), MG 18./21.12., Neuss 29.12.
 - 17.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 18./21.12., Neuss 29.12.
+- 18.12.2026 Youtilly-Scout: keine neuen Mails. Lose bleiben zurückgestellt (Inhaber 03.12.); Fristen MG 18.12. (heute)/21.12., Neuss 29.12.
 - 2026-12-16 · Marketing-Chef: GBP 7 Tage 18/2/0; Anrufliste leer; keine Anfragen. 2 Handgriffe: Bewertungsbitte Elsdorf nach Fertigstellung, Kleinanzeigen bis 23.12. verlängern. Keine neuen Aufgaben für Helfer. · offen
 - 2026-12-14 · Marketing-Chef: GBP 7 Tage 24/0/0; Anrufliste leer; Kundenfrage Termin 05.01. an Inhaber; keine neuen Aufgaben für Helfer. · offen
 - 2026-12-15 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe; neue Fotos (Mängel Neubau 14.12.) sind Arbeits-Dokumentation. Idee: Vorher/Nachher WE 1.64 (Inhaber am 14.12. um kurzes Video gebeten). · offen
