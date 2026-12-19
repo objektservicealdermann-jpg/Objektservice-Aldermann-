@@ -15,7 +15,6 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" as="image" href="/img/hero-poster.jpg">
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 {
@@ -74,8 +73,78 @@
 <main id="inhalt">
 
 <section class="hero" aria-labelledby="hero-titel">
-  <div class="hero-bg" role="img" aria-label="Eindrücke aus der Arbeit: Innenhof-Pflege, Heckenschnitt, Formschnitt, Montage">
-    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/img/hero-poster.jpg" aria-hidden="true"><source src="/video/hero.mp4" type="video/mp4"></video>
+  <div class="hero-bg" aria-hidden="true">
+    <svg class="hero-svg" viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14030a"/><stop offset=".55" stop-color="#4a0a12"/><stop offset="1" stop-color="#8a1419"/></linearGradient>
+  <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#f29a4a"/></linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a1416"/><stop offset="1" stop-color="#3d2023"/></linearGradient>
+  <linearGradient id="wallL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a0b0d"/><stop offset="1" stop-color="#26110f"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy="1" r=".6"><stop offset="0" stop-color="#ffb870" stop-opacity=".55"/><stop offset="1" stop-color="#ffb870" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c0708"/><stop offset="1" stop-color="#0a0203"/></linearGradient>
+ </defs>
+ <rect width="1440" height="800" fill="url(#sky)"/>
+ <circle cx="1010" cy="70" r="26" fill="#f6d2c4" opacity=".55"/>
+ <path d="M0 640 Q240 600 480 630 T980 615 T1440 625 V800 H0Z" fill="#2a080c" opacity=".7"/>
+ <!-- Nebengebäude hinten -->
+ <rect x="560" y="420" width="160" height="230" fill="#200a0d"/>
+ <g fill="#f2a35a" opacity=".55"><rect x="585" y="450" width="22" height="28"/><rect x="640" y="450" width="22" height="28"/><rect x="585" y="510" width="22" height="28"/><rect x="680" y="560" width="22" height="28"/></g>
+ <!-- Mehrfamilienhaus: Seitenwand -->
+ <polygon points="760,250 820,220 820,690 760,690" fill="url(#wallL)"/>
+ <!-- Front -->
+ <rect x="820" y="220" width="520" height="470" fill="url(#wall)"/>
+ <!-- Dachkante + Staffelgeschoss -->
+ <rect x="808" y="208" width="544" height="14" fill="#4a2a2c"/>
+ <rect x="900" y="140" width="380" height="70" fill="#2f1719"/>
+ <rect x="890" y="130" width="400" height="12" fill="#55302f"/>
+ <g fill="url(#win)"><rect x="920" y="155" width="110" height="48"/><rect x="1050" y="155" width="110" height="48" opacity=".75"/><rect x="1180" y="155" width="80" height="48"/></g>
+ <!-- Fensterreihen -->
+ <g id="row">
+  <rect x="850" y="250" width="90" height="70" fill="url(#win)"/>
+  <rect x="965" y="250" width="90" height="70" fill="url(#win)" opacity=".35"/>
+  <rect x="1080" y="250" width="90" height="70" fill="url(#win)"/>
+  <rect x="1195" y="250" width="115" height="70" fill="url(#win)" opacity=".85"/>
+ </g>
+ <use href="#row" y="110"/>
+ <g transform="translate(0,220)"><rect x="850" y="250" width="90" height="70" fill="url(#win)" opacity=".4"/><rect x="965" y="250" width="90" height="70" fill="url(#win)"/><rect x="1080" y="250" width="90" height="70" fill="url(#win)" opacity=".9"/><rect x="1195" y="250" width="115" height="70" fill="url(#win)" opacity=".3"/></g>
+ <!-- Fensterkreuze -->
+ <g stroke="#2a1416" stroke-width="3"><path d="M895 250v290M1010 250v290M1125 250v290M1252 250v290"/></g>
+ <!-- Balkone -->
+ <g fill="#5a3434"><rect x="1185" y="320" width="135" height="8"/><rect x="1185" y="430" width="135" height="8"/><rect x="1185" y="540" width="135" height="8"/></g>
+ <g fill="#ffffff" opacity=".12"><rect x="1185" y="296" width="135" height="24"/><rect x="1185" y="406" width="135" height="24"/><rect x="1185" y="516" width="135" height="24"/></g>
+ <!-- Eingang -->
+ <rect x="985" y="580" width="110" height="110" fill="#ffd29a"/>
+ <rect x="975" y="568" width="130" height="12" fill="#5a3434"/>
+ <rect x="1036" y="590" width="8" height="100" fill="#3a1d1f"/>
+ <rect x="850" y="590" width="90" height="60" fill="url(#win)" opacity=".6"/>
+ <rect x="1160" y="590" width="150" height="60" fill="url(#win)" opacity=".5"/>
+ <!-- rote Lichtlinie unter Dachkante -->
+ <rect x="820" y="222" width="520" height="3" fill="#ff3b3f" opacity=".85"/>
+ <!-- Lichtkegel an der Fassade -->
+ <path d="M870 690 L835 520 L905 520Z" fill="url(#glow)"/>
+ <path d="M1300 690 L1265 520 L1335 520Z" fill="url(#glow)"/>
+ <!-- Boden -->
+ <rect y="688" width="1440" height="112" fill="url(#ground)"/>
+ <rect x="975" y="690" width="130" height="110" fill="#ffcf8f" opacity=".12"/>
+ <!-- Bäume mit Bodenstrahlern -->
+ <g>
+  <ellipse cx="700" cy="560" rx="70" ry="80" fill="#3b1512"/>
+  <ellipse cx="690" cy="575" rx="52" ry="58" fill="#6b2a1c"/>
+  <ellipse cx="700" cy="600" rx="34" ry="30" fill="#c8743a" opacity=".55"/>
+  <rect x="695" y="620" width="10" height="70" fill="#2a100c"/>
+  <ellipse cx="700" cy="690" rx="60" ry="10" fill="#ffb870" opacity=".35"/>
+ </g>
+ <g>
+  <ellipse cx="1395" cy="590" rx="55" ry="66" fill="#3b1512"/>
+  <ellipse cx="1388" cy="605" rx="40" ry="46" fill="#6b2a1c"/>
+  <rect x="1390" y="640" width="9" height="50" fill="#2a100c"/>
+ </g>
+ <!-- Hecke -->
+ <rect x="820" y="660" width="150" height="30" rx="12" fill="#2b0f0c"/>
+ <rect x="1110" y="660" width="230" height="30" rx="12" fill="#2b0f0c"/>
+ <!-- Spiegelung -->
+ <rect y="760" width="1440" height="2" fill="#ff3b3f" opacity=".25"/>
+</svg>
   </div>
   <div class="hero-intro" aria-hidden="true" hidden><video muted playsinline preload="auto"><source src="/video/logo-intro.mp4" type="video/mp4"></video></div>
   <div class="wrap">
