@@ -98,3 +98,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-15 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe; neue Fotos (Mängel Neubau 14.12.) sind Arbeits-Dokumentation. Idee: Vorher/Nachher WE 1.64 (Inhaber am 14.12. um kurzes Video gebeten). · offen
 - 2026-12-18 · Video-Creator: kein neues Video – Reel „Montage“ und der Instagram-Stapel vom 18.12. (Beitrag + 2 Stories) warten auf Freigabe; neue Fotos (Mängel Neubau 18.12.) sind Arbeits-Dokumentation, nicht für Social Media. Vorher/Nachher-Clip vom Inhaber weiter offen. · offen
 - 2026-12-19 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
+- 2026-12-19 · Youtilly-Scout: keine neuen Mails/Ausschreibungen. · erledigt
