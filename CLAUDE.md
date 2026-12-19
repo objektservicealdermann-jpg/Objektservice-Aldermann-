@@ -27,7 +27,7 @@ Kommunikation mit dem Inhaber immer auf Deutsch, einfach und ohne Fachjargon. De
 
 ## Website-Aufbau
 Alle öffentlichen Dateien liegen im Ordner `public/` (nur dieser Ordner geht online).
-- `index.html` – Startseite (Hero mit Video `video/hero.mp4`, Poster `img/hero-poster.jpg`)
+- `index.html` – Startseite (seit 19.12.2026 Nacht-Design mit Inhaber-OK: dunkler Grund, Rot als Akzent, Glas-Karten; Hero = gezeichnetes Mehrfamilienhaus bei Nacht als SVG statt Video – später durch eigenes Nachtfoto ersetzen; Foto „Über uns“ soll ein Foto vom Inhaber werden, kommt noch). Farben/Overrides am Ende von `css/style.css` („Nacht-Design“).
 - `leistungen/{gartenpflege,hausmeisterservice,reparatur-montage}/` – Leistungsseiten
 - `leistungen/winterdienst/` – Winterdienst (Grafik `img/winterdienst-grafik.jpg`, kein echtes Foto – beim ersten Schnee echtes Foto vom Inhaber einbauen)
 - `hausmeisterservice-{dueren,aachen,koeln,duesseldorf}/` – Städteseiten (eigene Texte, nicht kopieren)
