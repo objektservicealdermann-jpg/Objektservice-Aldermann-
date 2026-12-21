@@ -22,6 +22,7 @@ Ziel: genug feste Arbeit, um Mitarbeiter einzustellen, die auf der Baustelle arb
 - 19.11.2026: Start. Feste Pflegeobjekte: (bitte vom Inhaber bestätigen). Google-Bewertungen: 6 (5,0). Briefe: 33 vorbereitet, noch nicht verschickt. Flyer: Druckdatei fertig.
 
 - 20.11.2026: Erste zwei Pflegeobjekte mit fester Monatspauschale unterschrieben (zusammen ca. 740 € netto/Monat + Winterdienst).
+- 21.12.2026 (Wochenstart): Feste Objekte: HG Haus mit Hecke läuft (ca. 352 €/Monat), L95 Düsseldorf ab 01.12. mit Monatspauschale (28 WE à 38 € = 1.064 €/Monat, Zahl der WE noch offen), Winterdienst Privat-Gehweg Jülich; Haus ohne Hecke ab 01.02.2027, Aachen ab ca. Mitte 2027. Umsatz Dezember bisher 4.678 € netto (8 Rechnungen, R-0142 bis R-0149), dazu am Monatsende L95 (Pauschale + Sonderleistung WE 1.64) und HG. Offen: R-0143 (Dachterrasse), R-0147 (GaLaBau-Partner), R-0149 (Elsdorf, fällig 26.12.). Offene Angebote: Bergheim Treppenhaus (AGB-0112), Winterdienst Köln (AGB-0110), Zaun (4.184 €). Google-Zahlen seit 17.12. nicht abrufbar (Windsor gesperrt), Stand 17.12.: 94 Aufrufe, 12 Website-Klicks, 0 Anrufe. Bewertungen 6 (5,0), bitte bestätigen.
 
 ## Ziel: 10.000 € netto Umsatz/Monat (gesetzt 20.11.2026)
 - Stand 20.11.2026: feste Pauschalen beauftragt ca. 740 €/Monat (Jülich, ab 12/2026 bzw. 02/2027); in Aussicht ca. 675–870 € (Aachen) und 1.878–2.504 € (Rahmenvertrag Stammkunde, ab 01/2027).
