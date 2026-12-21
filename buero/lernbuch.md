@@ -77,3 +77,8 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - 15.12.2026: Lieferanten stellen auf E-Rechnung um und verlangen per Mail die Stammdaten mit Frist (sonst Kundenkonto gesperrt). Solche Mails mit Link nie blind anklicken lassen: dem Inhaber raten, sich über die offizielle Seite oder per Anruf beim Händler zu melden.
 
 - 18.12.2026 (Wochenpflege): Website alle 9 Seiten 200, Saison-Band Winter passt. Fotos aus dem Hotel nicht für Social Media nehmen (wirkt wie Bestandskunden-Referenz) – lieber neutrale Außen-/Montagefotos. Grafiken mit eigenem Text (winterdienst-grafik.jpg) eignen sich nicht als Hintergrund für Text-Overlay. Windsor-Gratistarif (1 Konto) blockiert GBP-Zahlen und ggf. Instagram-Posting – Entscheidung des Inhabers abwarten.
+
+## 21.12.2026 – Mängellisten L95 (DE + PL)
+- Sprachdiktat des Inhabers: „Klappe“ = Revisionsklappe (Heizung / Wasser-Absperrung), nicht raten. „bei gestrichen“ = beistreichen (ausbessern), nicht „beige“. „Abgas/Abkastung“ = Abkastung (Kofferung) über Küchenschränken.
+- Jede Liste: Logo oben, je Punkt Deutsch + darunter Polnisch, eine A4-Seite, unten roter Hinweis „auf komplette Versiegelung achten (Sockel, Türzargen beidseitig)“. Generator im Scratchpad (maengel/gen.py).
+- Bei unklaren Stellen lieber kurz nachfragen statt zwei Dinge zusammenzulegen.
