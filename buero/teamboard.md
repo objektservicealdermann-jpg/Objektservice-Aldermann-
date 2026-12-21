@@ -100,3 +100,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-19 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
 - 2026-12-19 · Youtilly-Scout: keine neuen Mails/Ausschreibungen. · erledigt
 - 2026-12-20 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
+- 2026-12-21 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
