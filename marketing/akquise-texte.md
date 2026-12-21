@@ -117,6 +117,7 @@ Objektservice Aldermann · 0176 23751407
 ### Pflege-Verlauf
 - 07.12.2026: Anzeigen „Winterdienst“ und „Heckenschnitt & Gartenpflege“ laufen am 23.12. ab. Vorschlag: Winterdienst vor Ablauf kostenlos verlängern (nicht für 3,99 € hochschieben); Heckenschnitt-Anzeige jetzt durch Nr. 9 „Kleine Aufträge“ ersetzen (Foto: public/img Montage-/Reparaturbild), Nr. 7 „Laub“ ab Mitte Dezember löschen.
 - 14.12.2026: Winterdienst-Anzeige vor Ablauf 23.12. kostenlos verlängern; Heckenschnitt-Anzeige durch Kombi „Kleine Aufträge“ (Winter-Fassung ohne Laub, 14.12.) ersetzen; Laub-Anzeige Nr. 7 löschen (Saison vorbei).
+- 21.12.2026: Keine neuen Nachrichten. Letzte Erinnerung: Winterdienst-Anzeige bis Mi 23.12. kostenlos verlängern, sonst ist sie weg. Über die Feiertage nichts Neues einstellen; ab 04.01.2027 Kombi „Kleine Aufträge“ einmal kostenlos erneuern (neues Datum = weiter oben).
 
 ## Telefon-Leitfaden Nachfass-Anruf Hausverwaltungen
 1. „Guten Tag, Aldermann vom Objektservice Aldermann aus Jülich. Ich hatte Ihnen letzte Woche einen Brief geschickt – Hausmeister- und Gartenservice mit fester Monatspauschale. Sind Sie die richtige Ansprechperson dafür?“
