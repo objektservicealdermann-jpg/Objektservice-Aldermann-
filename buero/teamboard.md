@@ -102,3 +102,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-20 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
 - 2026-12-21 · SEO-Check: sauber (11 Seiten 200, Titel/Beschreibungen/H1/Alt-Texte ok, keine Preise, keine kaputten Links, JSON-LD gültig).
 - 2026-12-21 · SEO-Wochenbericht: Seiten-Checks 15.–21.12. sauber; Startseite auf Nacht-Design umgestellt (19.12., Inhaber-OK); Seite-2-Offensive weiter nicht möglich (Search Console nicht verbunden, Windsor Free-Tarif gesperrt); KI-Check: noch keine Antworten vom Inhaber.
+- 2026-12-21 · Youtilly-Scout: keine neuen Mails/Ausschreibungen. · erledigt
