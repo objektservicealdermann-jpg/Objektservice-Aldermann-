@@ -30,3 +30,4 @@ Stand: 24.11.2026
 ## Status
 - 24.11.2026: Gelbe Seiten/Das Örtliche/Das Telefonbuch und Bing Places vom Inhaber eingetragen. Apple ausgelassen.
 - KI-Sichtbarkeits-Check (Gelbe Seiten) am 24.11.2026: 4/100, 0 von 30 Nennungen – Wiederholung ca. Ende Dezember zum Vergleich.
+- 22.12.2026 Nachprüfung: Gelbe Seiten findet „Objektservice Aldermann“ in Jülich NICHT (0 Treffer) – Eintrag offenbar nicht freigeschaltet. Auftragsbank.de zeigt noch alte Kölner Adresse (Luxemburgerstr.) und im Anzeigentext „Hotels“ → beim Inhaber ändern lassen. KI-Check soll der Inhaber wiederholen.
