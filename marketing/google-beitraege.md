@@ -59,7 +59,7 @@ Ihr Team von Objektservice Aldermann
 ---
 
 ## 5 – Feiertage: Abfuhrtermine verschieben sich
-Status: offen (freigegeben 15.12.2026, geplant 22.12.2026)
+Status: veröffentlicht am 22.12.2026
 Foto: muelltonnenbox-montage.jpg · Knopf: CALL
 
 Über Weihnachten und Neujahr verschieben sich fast überall die Abfuhrtermine, oft um einen oder zwei Tage. Wer da nicht aufpasst, hat die Tonnen am falschen Tag draußen stehen oder bleibt auf vollen Tonnen sitzen. Bei den Objekten, die wir betreuen, haben wir die Feiertagstermine schon eingeplant und stellen die Tonnen rechtzeitig raus und wieder rein. Wenn Sie so etwas auch für Ihr Haus suchen, rufen Sie uns gern an.

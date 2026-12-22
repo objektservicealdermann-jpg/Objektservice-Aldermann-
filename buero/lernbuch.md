@@ -82,3 +82,6 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - Sprachdiktat des Inhabers: „Klappe“ = Revisionsklappe (Heizung / Wasser-Absperrung), nicht raten. „bei gestrichen“ = beistreichen (ausbessern), nicht „beige“. „Abgas/Abkastung“ = Abkastung (Kofferung) über Küchenschränken.
 - Jede Liste: Logo oben, je Punkt Deutsch + darunter Polnisch, eine A4-Seite, unten roter Hinweis „auf komplette Versiegelung achten (Sockel, Türzargen beidseitig)“. Generator im Scratchpad (maengel/gen.py).
 - Bei unklaren Stellen lieber kurz nachfragen statt zwei Dinge zusammenzulegen.
+
+## 22.12.2026 – Google-Beitrag
+- Beitrag 5 (Feiertage: Abfuhrtermine verschieben sich) veröffentlicht. Posten über Windsor klappt trotz Gratistarif-Sperre, nur das Lesen der Zahlen ist gesperrt (3 Konten verbunden, 1 erlaubt). Keine neuen Profilzahlen.
