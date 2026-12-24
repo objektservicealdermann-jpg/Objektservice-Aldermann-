@@ -56,3 +56,6 @@
 ## Scout 21.12.2026
 - **NEU, passend: Winterdienst an mehreren Objekten in Jülich und Umgebung ab 01.01.2027** (Kleinanzeigen, Anzeige vom 16.12.2026, Firma aus Leverkusen). Gesucht wird Unterstützung im Bereitschaftsdienst: bei Schnee räumen, bei Glätte streuen, Einsätze dokumentieren. Tour und Konditionen werden persönlich besprochen. Kontakt nur über Kleinanzeigen-Nachricht. Link: https://www.kleinanzeigen.de/s-anzeige/winterdienst-in-aachen-gesucht-m-w-d-/3600822082-109-1930 – Warum passend: Objekte direkt in Jülich, Winterdienst ist unser Kerngeschäft; als Subunternehmer mit eigener Rechnung anbieten (nicht als Minijob). Vorher klären: Bezahlung pro Einsatz oder Bereitschaftspauschale, wie viele Objekte, Streugut gestellt?
 - Geprüft, nicht passend: Stadt Aachen Gebäudereinigung 5 Lose (reine Innenreinigung, Frist 08.01.2027); Bad Münstereifel Winterdienst maschinell (bekannt, Großgerät); Stellenanzeigen Hausmeister MG/Düren (Festanstellung/Minijob).
+
+## Scout 24.12.2026
+- Keine neuen passenden Funde (Weihnachtswoche, kaum neue Veröffentlichungen). Geprüft: Sammelportale Hausmeister/Winterdienst (nur Übersichten ohne konkrete Lose in der Region). Offen bleiben: Geilenkirchen Grünflächenpflege (Frist 15.01.2027), Winterdienst-Gesuch Jülich (Kleinanzeigen).
