@@ -83,3 +83,4 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 
 ## 22.12.2026 – Google-Beitrag
 - Beitrag 5 (Feiertage: Abfuhrtermine verschieben sich) veröffentlicht. Posten über Windsor klappt trotz Gratistarif-Sperre, nur das Lesen der Zahlen ist gesperrt (3 Konten verbunden, 1 erlaubt). Keine neuen Profilzahlen.
+- 25.12.2026 (Wochenpflege): Social-Grafiken im Nacht-Design der Website bauen (dunkelroter Verlauf, warmes Fensterlicht, Glas-Karte, weißes Logo oben) – der Inhaber wollte den Weihnachtsbeitrag ausdrücklich so. Grafiken mit Text im Hintergrund (z. B. winterdienst-grafik.jpg) taugen nicht als Story-Hintergrund, lieber schlichter Verlauf mit Schnee.
