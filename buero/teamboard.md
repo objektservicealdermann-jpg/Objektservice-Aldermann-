@@ -118,6 +118,7 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-26 · SEO-Check 26.12.2026: sauber
 - 2026-12-27 · SEO-Check 27.12.2026: sauber
 - 2026-12-28 · SEO-Check 28.12.2026: sauber
+- 2026-12-28 · SEO-Wochenbericht: Seiten-Checks 22.–28.12. sauber, keine Änderungen; Seite-2-Offensive weiter nicht möglich (keine Search-Console-Daten, Inhaber um CSV-Export gebeten); KI-Check: noch keine Antworten. · offen
 - 2026-12-26 · Youtilly-Scout: keine neuen Youtilly-Mails. MG-Lose (Fristen 07./11./12.01., 02.02.) warten auf Antwort des Inhabers; Termin 06.01. in der Kommandozentrale.
 - 2026-12-22 · Video-Creator: kein neues Video – Reel „Montage“ + Stapel 18.12. warten noch auf Freigabe (Regel 04.12.: keinen neuen Stapel dazulegen), kein neues Material vom Inhaber. · erledigt
 - 2026-12-21 · Marketing-Chef: Weihnachtswoche ruhig halten; Winterdienst-Gesuch Jülich (Scout) an Inhaber, Kleinanzeigen bis 23.12. verlängern, Bewertungsbitte Elsdorf nach Zahlung. Hausverwaltungs-Anrufe ab 04.01. · offen
