@@ -114,10 +114,19 @@ Objektservice Aldermann · 0176 23751407
 **Fotos:** public/img/moebel-reparatur.jpg (Titelbild), public/img/innenausbau-tuerrahmen.jpg, public/social/post-entruempelung-vorher-nachher.jpg
 
 
+### 11. Januar-Fassung Möbel- & Lampenmontage (neu 28.12.2026, Januar 2027)
+**Titel:** Möbel, Regale und Lampen aufbauen – Jülich & Umgebung
+Unterm Baum lag ein neues Regal, im Flur steht noch der Karton vom Schrank? Wir bauen Möbel auf, hängen Regale, Spiegel und Bilder sicher an die Wand und schließen Lampen an. Gelernter Schreiner, sauberes Arbeiten, Verpackung nehmen wir auf Wunsch mit.
+Schreiben Sie uns kurz, was aufgebaut werden soll, gern mit Foto. Wir melden uns mit einem Termin.
+Objektservice Aldermann · 0176 23751407
+**Fotos:** public/img/moebel-reparatur.jpg (Titelbild), public/img/innenausbau-tuerrahmen.jpg
+
 ### Pflege-Verlauf
 - 07.12.2026: Anzeigen „Winterdienst“ und „Heckenschnitt & Gartenpflege“ laufen am 23.12. ab. Vorschlag: Winterdienst vor Ablauf kostenlos verlängern (nicht für 3,99 € hochschieben); Heckenschnitt-Anzeige jetzt durch Nr. 9 „Kleine Aufträge“ ersetzen (Foto: public/img Montage-/Reparaturbild), Nr. 7 „Laub“ ab Mitte Dezember löschen.
 - 14.12.2026: Winterdienst-Anzeige vor Ablauf 23.12. kostenlos verlängern; Heckenschnitt-Anzeige durch Kombi „Kleine Aufträge“ (Winter-Fassung ohne Laub, 14.12.) ersetzen; Laub-Anzeige Nr. 7 löschen (Saison vorbei).
 - 21.12.2026: Keine neuen Nachrichten. Letzte Erinnerung: Winterdienst-Anzeige bis Mi 23.12. kostenlos verlängern, sonst ist sie weg. Über die Feiertage nichts Neues einstellen; ab 04.01.2027 Kombi „Kleine Aufträge“ einmal kostenlos erneuern (neues Datum = weiter oben).
+
+- 28.12.2026: Keine neuen Nachrichten. Vorschlag für Januar: Anzeige Nr. 5 „Möbel- & Küchenmontage“ durch die Januar-Fassung Nr. 11 ersetzen (nach Weihnachten wird viel aufgebaut), ab 04.01. einstellen. Kombi „Kleine Aufträge“ am 04.01. kostenlos erneuern. Winterdienst-Anzeige weiterlaufen lassen.
 
 ## Telefon-Leitfaden Nachfass-Anruf Hausverwaltungen
 1. „Guten Tag, Aldermann vom Objektservice Aldermann aus Jülich. Ich hatte Ihnen letzte Woche einen Brief geschickt – Hausmeister- und Gartenservice mit fester Monatspauschale. Sind Sie die richtige Ansprechperson dafür?“
