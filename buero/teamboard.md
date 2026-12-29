@@ -126,3 +126,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-21 · Marketing-Chef: Weihnachtswoche ruhig halten; Winterdienst-Gesuch Jülich (Scout) an Inhaber, Kleinanzeigen bis 23.12. verlängern, Bewertungsbitte Elsdorf nach Zahlung. Hausverwaltungs-Anrufe ab 04.01. · offen
 - 2026-12-29 · SEO-Check 29.12.2026: sauber
 - 2026-12-29 · Youtilly-Scout: keine neuen Mails, offene Lose (Frist 07.01.) warten auf Preis-OK
+- 2026-12-29 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe (Regel 04.12.); neue Fotos heute (Technikraum/Warmwasser Neubau, Heizkreisverteiler) sind Arbeits-Dokumentation, nicht für Social Media. · erledigt
