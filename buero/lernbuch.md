@@ -88,3 +88,4 @@ Format: `JJJJ-MM-TT · Helfer · Erkenntnis`
 - 25.12.2026 (Wochenpflege): Social-Grafiken im Nacht-Design der Website bauen (dunkelroter Verlauf, warmes Fensterlicht, Glas-Karte, weißes Logo oben) – der Inhaber wollte den Weihnachtsbeitrag ausdrücklich so. Grafiken mit Text im Hintergrund (z. B. winterdienst-grafik.jpg) taugen nicht als Story-Hintergrund, lieber schlichter Verlauf mit Schnee.
 
 - 29.12.2026: Rechnungsempfänger bei Hausverwaltungen vor jeder Rechnung mit dem Angebot abgleichen. Steht dort der Eigentümer (c/o Verwaltung), muss er auch auf die Rechnung.
+- 29.12.2026: Beitrag 6 (Neue Möbel nach Weihnachten) veröffentlicht. Profilzahlen weiter gesperrt (Windsor Gratistarif).

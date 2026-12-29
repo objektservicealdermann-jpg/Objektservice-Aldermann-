@@ -70,7 +70,7 @@ Ihr Team von Objektservice Aldermann
 ---
 
 ## 6 – Neue Möbel nach Weihnachten
-Status: offen (freigegeben 15.12.2026, geplant 29.12.2026)
+Status: veröffentlicht am 29.12.2026
 Foto: moebel-reparatur.jpg · Knopf: LEARN_MORE → https://www.objektservicealdermann.com/leistungen/reparatur-montage/
 
 Der neue Schrank steht noch im Karton im Flur? Dann kommen wir gern vorbei und bauen ihn auf. Bei uns arbeitet ein gelernter Schreiner, deshalb steht am Ende alles gerade, die Türen schließen sauber und auf Wunsch wird der Schrank auch an der Wand gesichert. Schicken Sie uns einfach ein Foto oder den Link zum Möbelstück per WhatsApp, dann sagen wir Ihnen schnell, wann wir Zeit haben.
