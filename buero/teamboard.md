@@ -128,3 +128,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-29 · Youtilly-Scout: keine neuen Mails, offene Lose (Frist 07.01.) warten auf Preis-OK
 - 2026-12-29 · Video-Creator: kein neues Video – Reel „Montage“ wartet weiter auf Freigabe (Regel 04.12.); neue Fotos heute (Technikraum/Warmwasser Neubau, Heizkreisverteiler) sind Arbeits-Dokumentation, nicht für Social Media. · erledigt
 - 2026-12-30 · SEO-Check 30.12.2026: sauber
+- 2026-12-30 · Youtilly-Scout: keine neuen Mails, offene Lose MG (Frist 07.01.) warten auf Entscheidung/Preis-OK
