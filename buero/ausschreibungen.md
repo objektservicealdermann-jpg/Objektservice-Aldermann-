@@ -59,3 +59,6 @@
 
 ## Scout 24.12.2026
 - Keine neuen passenden Funde (Weihnachtswoche, kaum neue Veröffentlichungen). Geprüft: Sammelportale Hausmeister/Winterdienst (nur Übersichten ohne konkrete Lose in der Region). Offen bleiben: Geilenkirchen Grünflächenpflege (Frist 15.01.2027), Winterdienst-Gesuch Jülich (Kleinanzeigen).
+
+## Scout 31.12.2026
+- Keine neuen passenden Funde (Jahreswechsel). Geprüft, nicht passend: Facility Management ZUE Düren (Bezirksregierung Köln, Rahmenvertrag mit Mindest-Personalschlüssel, Umsatz-/Referenznachweisen, zu groß); Erstaufnahme Mönchengladbach (Hausmeister + Entsorgung + Personal, zu groß); Gesuche-Suche: nur Stellenangebote außerhalb der Region. Offen bleiben: Geilenkirchen Grünflächenpflege (Frist 15.01.2027), Winterdienst-Gesuch Jülich (Kleinanzeigen).
