@@ -130,3 +130,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-30 · SEO-Check 30.12.2026: sauber
 - 2026-12-30 · Youtilly-Scout: keine neuen Mails, offene Lose MG (Frist 07.01.) warten auf Entscheidung/Preis-OK
 - 2026-12-30 · Marketing-Chef: ruhige Woche; Handgriff Bewertungsbitte Elsdorf (Rechnung bezahlt) an Inhaber; → Social: Neujahrsbeitrag 31.12./01.01. vorbereiten und dem Inhaber zeigen; Anrufe ab 04.01. · offen
+- 2026-12-31 · SEO-Check 31.12.2026: sauber
