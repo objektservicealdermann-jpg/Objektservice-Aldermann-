@@ -134,3 +134,4 @@ Format: `JJJJ-MM-TT · von → an · Aufgabe/Info · Status (offen/erledigt)`
 - 2026-12-31 · Youtilly-Scout: keine neuen Mails, offene Lose MG (Frist 07.01.) warten auf Entscheidung/Preis-OK
 - 2027-01-01 · SEO-Check 01.01.2027: sauber
 - 2027-01-01 · Youtilly-Scout: keine neuen Mails, offene Lose MG (Frist 07.01.) warten auf Entscheidung/Preis-OK
+- 2027-01-01 · Marketing-Chef: Neujahrsbeitrag-Text an Inhaber (wartet auf OK); ab 04.01. Hausverwaltungs-Anrufe; → Social: nach OK posten · offen

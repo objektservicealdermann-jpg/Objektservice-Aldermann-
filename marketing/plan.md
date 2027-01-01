@@ -56,3 +56,8 @@ Grenzen: keine Spam-Mails (UWG §7), keine gekauften/gefälschten Bewertungen, k
 - 28.12.2026 (Marketing-Chef): Lage: Google-Zahlen weiter nicht abrufbar; Anrufliste leer; keine neuen Kundenanfragen per Mail. Neu: Anfrage Objektpflege EFH Jülich (Besichtigung 29.12.), Tonnen bei der HG fair auf Pauschale umgestellt (gut fürs Verhältnis, HG kann weitere Objekte bringen). Vorbereitet: Anrufplan erste Januarwoche (`marketing/anrufplan-januar.md`, 19 Hausverwaltungen Jülich/Düren/Kreis Heinsberg/Aachen, 3–4 pro Tag). Diese Woche keine neuen Handgriffe für den Inhaber außer Besichtigung und offenen Freigaben.
 
 - 30.12.2026 (Marketing-Chef): Lage: Google-Zahlen weiter nicht abrufbar (Windsor gesperrt); Anrufliste leer; keine neuen Kundenanfragen per Mail. Besichtigung Objektpflege EFH Jülich (29.12.) auf Wunsch der Kundin verschoben, sie meldet sich. Neubau Düsseldorf: Mängelbericht einer Wohnung an Verwaltung und Bauleitung (zeigt, dass wir uns kümmern). Handgriffe: (1) Bewertungsbitte an Privatkundin Boden Elsdorf, Rechnung bezahlt (Text fertig, per WhatsApp), (2) Windsor-Entscheidung für Google-Zahlen. Neujahrsbeitrag 31.12./01.01. vorbereiten (Social), Hausverwaltungs-Anrufe ab 04.01. nach marketing/anrufplan-januar.md.
+
+### 01.01.2027 – Marketing-Chef
+- Feiertag, ruhiger Lauf. Neujahrsbeitrag (Instagram + Google) als Text vorbereitet, wartet auf OK des Inhabers.
+- Woche ab 04.01.: Hausverwaltungs-Anrufe starten (Anrufliste), Bewertungsbitte Elsdorf weiter offen.
+- Google-Zahlen nicht abrufbar (Windsor-Lesezugriff weiter gesperrt).
